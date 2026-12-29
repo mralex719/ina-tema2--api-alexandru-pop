@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Fox API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Random Fox Generator 🦊</h1>
+
+    <button id="fetchBtn" type="button">Afișează o vulpe random</button>
+
+    <div id="statusArea" class="status-area">
+      <p id="loading" class="loading hidden">Se încarcă imaginea...</p>
+      <div id="errorBox" class="error-box hidden" role="alert"></div>
+    </div>
+
+    <div class="image-wrapper">
+      <img
+        id="foxImage"
+        class="hidden"
+        src=""
+        alt="Fotografie aleatorie cu o vulpe generată prin Random Fox API"
+      >
+    </div>
+
+    <table id="metadataTable" class="metadata-table hidden">
+      <thead>
+        <tr>
+          <th>Metadată</th>
+          <th>Valoare</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ID vulpe</td>
+          <td id="metaId">-</td>
+        </tr>
+        <tr>
+          <td>URL imagine</td>
+          <td id="metaUrl">-</td>
+        </tr>
+        <tr>
+          <td>Format imagine</td>
+          <td id="metaFormat">-</td>
+        </tr>
+        <tr>
+          <td>File size</td>
+          <td id="metaFileSize">-</td>
+        </tr>
+        <tr>
+          <td>Dimensiune imagine</td>
+          <td id="metaDimensions">-</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
